@@ -1,0 +1,44 @@
+const request = require("express/lib/request");
+const {connected, secretkey} = require('../../../setting/connect');
+const queries = require('../../queries/function/user_update_query');
+
+const jwt = require('jsonwebtoken');
+
+
+const update_user = (request, respond) => {
+
+    const { full_name, role,depart, user_status } = request.body;
+
+    console.log(user_id);
+
+        jwt.verify(request.accessToken, secretkey, (err, rtoken)=>{
+            if(err){
+                respond.status(200).json("token expire");
+            }else{
+
+                const id = rtoken.id;
+
+                console.log(id);
+
+                connected.query(queries.update_user,[full_name, role,depart, user_status, id],(error, results)=>{
+                
+                    if(error) throw error;
+                    if(results){
+                        respond.status(200).json("ອັບເດດສຳເລັດ");
+                    }else{
+                        respond.status(200).json("ອັບເດດບໍ່ໄດ້");
+                    }
+                    
+    
+                });
+
+            }
+        })
+
+
+            
+        }
+
+module.exports = {
+    update_user,
+}

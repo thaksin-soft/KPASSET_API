@@ -1,0 +1,140 @@
+{
+	"info": {
+		"_postman_id": "5d50d825-1c79-4534-a73f-93262e7100f0",
+		"name": "scn_microfinance",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "9206420"
+	},
+	"item": [
+		{
+			"name": "login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"username\": \"superadmin\",\n    \"password\":\"123\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:1500/api/login",
+					"host": [
+						"localhost"
+					],
+					"port": "1500",
+					"path": [
+						"api",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "register",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"full_name\": \"sin\",\n    \"user_name\":\"sin\",\n    \"user_password\":\"1234\",\n    \"role\":1,\n    \"depart\":1,\n    \"add_by\":1\n\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:1500/api/register",
+					"host": [
+						"localhost"
+					],
+					"port": "1500",
+					"path": [
+						"api",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "update_user",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"full_name\": \"thaksin\",\n    \"user_name\":\"sin\",\n    \"role\":1,\n    \"depart\":1,\n    \"user_status\":0\n\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "localhost:1500/api/update_user",
+					"host": [
+						"localhost"
+					],
+					"port": "1500",
+					"path": [
+						"api",
+						"update_user"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "depart",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:1500/api/depart",
+					"host": [
+						"localhost"
+					],
+					"port": "1500",
+					"path": [
+						"api",
+						"depart"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "provice",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "localhost:1500/api/provice",
+					"host": [
+						"localhost"
+					],
+					"port": "1500",
+					"path": [
+						"api",
+						"provice"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "district",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
